@@ -1,0 +1,5 @@
+@use "abstracts";
+
+h2{
+    color: abstracts.$firstColor;
+}
